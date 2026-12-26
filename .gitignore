@@ -1,0 +1,5 @@
+agence.db
+agence.db-*
+.env
+.env.*
+node_modules/

@@ -1,0 +1,11 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Horizon Transport</title>
+<link rel="manifest" href="/manifest.json"><link rel="icon" href="/icon.svg"><meta name="theme-color" content="#0f3d4c">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7f7;color:#14272e;font:16px/1.5 system-ui,sans-serif}
+header{background:#0f3d4c;color:#fff;padding:14px;border-bottom:5px solid #e8a61c}nav{display:flex;gap:6px;overflow-x:auto;margin-top:8px}
+main{max-width:1100px;margin:auto;padding:14px}input,select{width:100%;font:inherit;padding:10px;border:1px solid #c5d3d5;border-radius:8px}
+button{font:600 15px system-ui;padding:10px 14px;border:1px solid #c5d3d5;border-radius:8px;background:#fff;color:#14272e;white-space:nowrap}button.go,button.on{background:#e8a61c;border-color:#e8a61c}
+label{display:block;margin-bottom:10px}table{width:100%;border-collapse:collapse;background:#fff;margin-top:12px}td,th{text-align:left;padding:8px;border-bottom:1px solid #d5e0e1}
+dialog{width:min(500px,95vw);border:0;border-radius:12px}.err{color:#b3362b}.login{max-width:340px;margin:8vh auto}
+@media(max-width:800px){tr:first-child{display:none}tr,td{display:block}tr{border:1px solid #d5e0e1;border-radius:10px;margin-bottom:10px}td[data-l]::before{content:attr(data-l)" : ";color:#5a6e74}}
+</style></head><body><header><b>Horizon Transport</b> <span id="who"></span><nav id="nav"></nav></header><main id="app"></main><dialog id="dlg"></dialog><script src="/app.js"></script></body></html>
